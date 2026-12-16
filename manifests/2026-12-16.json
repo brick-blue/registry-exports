@@ -23,5 +23,37 @@
   "fields": "document",
   "signature": "eeJcYj9J47z/kXihAnAdnsDiTW70zCCeURQKoFd4OUeVPU5bI5sPbSP3dSIXR9lXrOuDkhr8V10TzkBO8SzWDw==",
   "keys": "https://brick.blue/.well-known/brick-blue-keys.json"
+ },
+ "proof": {
+  "state": "proven",
+  "digest": "1146893c1e3a99c09c436388201a0c3f5039d037ae7732849105ab4a03fee387",
+  "pulseSeq": 120123,
+  "leafIndex": 0,
+  "size": 1,
+  "path": [],
+  "pulse": {
+   "document": {
+    "v": 1,
+    "type": "pulse",
+    "chain": "0d7a0591394795c4bba737e23f5cc6b63c311fcc741b5aa50e168ed8d33e109d",
+    "seq": 120123,
+    "prev": "2c6dabea83b021c73333decb7f71120bbf2e4a1cb8354b674e0ac943993630e8",
+    "prevAt": "2026-12-16T00:23:57.949Z",
+    "at": "2026-12-16T00:24:58.402Z",
+    "radiusMs": 500,
+    "clock": {
+     "source": "none",
+     "rootDistanceMs": 0
+    },
+    "stepMs": null,
+    "entropy": "f88b244c5813166e1ea5b399c0e4f73aafbc01e63dd6678727abe5eb52bdf009",
+    "root": "0134615d4ee83330e764943dd5a12c23f87e8a4457c7a18634ac66284f804bc5",
+    "count": 1
+   },
+   "digest": "9530639958ee250ab3a2eb9d175f2d0a760565f35826d2f0ad2cb553f56bdad4",
+   "code": "95306399",
+   "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+   "signature": "sgyShV9F1+wU1Sy1ss9EimrYhkwaCy3EZmsJHr8sxD/+JsfqqldUJtIdDKf4ylZseO+k+b/pdcj+dG0dRd6QBQ=="
+  }
  }
 }
