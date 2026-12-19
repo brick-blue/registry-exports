@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "type": "brick.blue-export",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T00:07:51.314Z",
+ "file": "2026-12-19.ndjson.gz",
+ "url": "https://brick.blue/api/v1/exports/2026-12-19.ndjson.gz",
+ "bytes": 143928492,
+ "sha256": "1b88463dc9576f1411e739212b122c8ae58793a542f198d8dfcf673fa82ef0bd",
+ "counts": {
+  "agents": 54713,
+  "x402": 446055
+ },
+ "method": "agents: every listing not marked missing; x402: every paid resource not marked gone (a week without a 402), single-use payment links excluded. Count the lines by type to check the counts; hash the file to check the stamp.",
+ "stamp": {
+  "pulse": 124187,
+  "acceptedAt": "2026-12-19T02:06:15.925Z",
+  "proof": "https://brick.blue/api/v1/time/stamps/1b88463dc9576f1411e739212b122c8ae58793a542f198d8dfcf673fa82ef0bd?pulse=124187"
+ },
+ "signed": {
+  "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+  "alg": "ed25519",
+  "fields": "document",
+  "signature": "EA5DCa3NNllbEW7CVPhFRnGL/fF42+ngsE7WPoHELZy1enMZcaTOJEZTNzf9FiT56hJWWcsOjIfsI0tC3csODw==",
+  "keys": "https://brick.blue/.well-known/brick-blue-keys.json"
+ },
+ "proof": {
+  "state": "proven",
+  "digest": "1b88463dc9576f1411e739212b122c8ae58793a542f198d8dfcf673fa82ef0bd",
+  "pulseSeq": 124187,
+  "leafIndex": 0,
+  "size": 1,
+  "path": [],
+  "pulse": {
+   "document": {
+    "v": 1,
+    "type": "pulse",
+    "chain": "0d7a0591394795c4bba737e23f5cc6b63c311fcc741b5aa50e168ed8d33e109d",
+    "seq": 124187,
+    "prev": "edf2178afa646bf361983138efbe4d17e4d6abe0ef55b62e3046aaa3f13543c7",
+    "prevAt": "2026-12-19T02:05:08.883Z",
+    "at": "2026-12-19T02:06:09.917Z",
+    "radiusMs": 500,
+    "clock": {
+     "source": "none",
+     "rootDistanceMs": 0
+    },
+    "stepMs": null,
+    "entropy": "a10778926bfa2bd82588a1be72463cc8454aa25d3d6eefadd2f1d6cf55f173d7",
+    "root": "6c80c5b3537f7436b64f6d6b59c12eb112e44329d9a3d1d36591d57320dc0ca1",
+    "count": 1
+   },
+   "digest": "550cb43ab0fa9165ece2ec927987f0229fe1bb535b8a9d5e6e05a5fe825fefad",
+   "code": "550CB43A",
+   "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+   "signature": "aWY45XUGXdsAfEoGRIjzd47eTKIvf/7NP1npgO49ytUS1iqelq5YAofZsCQoEJQEzPNr2pADpSN16zZ1YxttCQ=="
+  }
+ }
+}
