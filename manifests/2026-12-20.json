@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "type": "brick.blue-export",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T00:07:48.667Z",
+ "file": "2026-12-20.ndjson.gz",
+ "url": "https://brick.blue/api/v1/exports/2026-12-20.ndjson.gz",
+ "bytes": 144028415,
+ "sha256": "2c13ed6d0f1c91f77130833b5871f1eb510521a9fc215f0fa958fc321ecec3b7",
+ "counts": {
+  "agents": 54713,
+  "x402": 446495
+ },
+ "method": "agents: every listing not marked missing; x402: every paid resource not marked gone (a week without a 402), single-use payment links excluded. Count the lines by type to check the counts; hash the file to check the stamp.",
+ "stamp": {
+  "pulse": 125575,
+  "acceptedAt": "2026-12-20T02:20:27.494Z",
+  "proof": "https://brick.blue/api/v1/time/stamps/2c13ed6d0f1c91f77130833b5871f1eb510521a9fc215f0fa958fc321ecec3b7?pulse=125575"
+ },
+ "signed": {
+  "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+  "alg": "ed25519",
+  "fields": "document",
+  "signature": "F6UMgh7tKPYpTS6NUy3YVbwpkeDnXp5Cm7S46wuK1dEejTsKyBzCHl59qQ2bnPg0BCZRqgeGIfvufeM82iIIDg==",
+  "keys": "https://brick.blue/.well-known/brick-blue-keys.json"
+ },
+ "proof": {
+  "state": "proven",
+  "digest": "2c13ed6d0f1c91f77130833b5871f1eb510521a9fc215f0fa958fc321ecec3b7",
+  "pulseSeq": 125575,
+  "leafIndex": 0,
+  "size": 1,
+  "path": [],
+  "pulse": {
+   "document": {
+    "v": 1,
+    "type": "pulse",
+    "chain": "0d7a0591394795c4bba737e23f5cc6b63c311fcc741b5aa50e168ed8d33e109d",
+    "seq": 125575,
+    "prev": "de0a17db67cb371a813c5c17ae98e8b2b7433f160e4a9cba3cf558e451a787ec",
+    "prevAt": "2026-12-20T02:19:25.690Z",
+    "at": "2026-12-20T02:20:25.049Z",
+    "radiusMs": 500,
+    "clock": {
+     "source": "none",
+     "rootDistanceMs": 0
+    },
+    "stepMs": null,
+    "entropy": "c149822c3605996282caf45a2a63a6acf86e7fb70b9a80e746ab0198128b7bca",
+    "root": "26a3fd2464f2f7aca1ee4ea523a529884abb5c2164a4a83a70c8194551a9e261",
+    "count": 1
+   },
+   "digest": "dc8d1f705bba75d9999a6d4940167b608dfdd8c711203026f5ff240c9ef21c84",
+   "code": "DC8D1F70",
+   "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+   "signature": "SbjEZvsb0BH/Gu8kmzK83ZaW/0HCWv/TpAT3IFPUxGHbTYXIsmBORJpT4/jbgQI6JrcegMeHY8507pnZ2+ykAw=="
+  }
+ }
+}
