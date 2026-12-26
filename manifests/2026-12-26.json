@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "type": "brick.blue-export",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T00:06:39.690Z",
+ "file": "2026-12-26.ndjson.gz",
+ "url": "https://brick.blue/api/v1/exports/2026-12-26.ndjson.gz",
+ "bytes": 149312315,
+ "sha256": "bdbfb802d8351b8f4d5c40d3113445adedfe2bfb3722f7b4c323650564f2aef1",
+ "counts": {
+  "agents": 55165,
+  "x402": 517046
+ },
+ "method": "agents: every listing not marked missing; x402: every paid resource not marked gone (a week without a 402), single-use payment links excluded. Count the lines by type to check the counts; hash the file to check the stamp.",
+ "stamp": {
+  "pulse": 133636,
+  "acceptedAt": "2026-12-26T00:29:31.923Z",
+  "proof": "https://brick.blue/api/v1/time/stamps/bdbfb802d8351b8f4d5c40d3113445adedfe2bfb3722f7b4c323650564f2aef1?pulse=133636"
+ },
+ "signed": {
+  "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+  "alg": "ed25519",
+  "fields": "document",
+  "signature": "R39WlXK4wSumUm+Cor/QGvYF/FgNljduiuKw9JjZpJvHXk/DNKTcDfIA1LUE18b8IKXyQNFBYssMrkTfAw/nCQ==",
+  "keys": "https://brick.blue/.well-known/brick-blue-keys.json"
+ },
+ "proof": {
+  "state": "proven",
+  "digest": "bdbfb802d8351b8f4d5c40d3113445adedfe2bfb3722f7b4c323650564f2aef1",
+  "pulseSeq": 133636,
+  "leafIndex": 0,
+  "size": 1,
+  "path": [],
+  "pulse": {
+   "document": {
+    "v": 1,
+    "type": "pulse",
+    "chain": "0d7a0591394795c4bba737e23f5cc6b63c311fcc741b5aa50e168ed8d33e109d",
+    "seq": 133636,
+    "prev": "96c4f50fe30626f887362da4dbcd8b6b99be43c7525e47e38e592eab95073ecc",
+    "prevAt": "2026-12-26T00:28:46.382Z",
+    "at": "2026-12-26T00:29:46.385Z",
+    "radiusMs": 500,
+    "clock": {
+     "source": "none",
+     "rootDistanceMs": 0
+    },
+    "stepMs": null,
+    "entropy": "cdaaef64ae675d718e79a1fa8fdf2c54f564cc488159b3c891f917e77d23c86c",
+    "root": "d6882093f89aab3006d0a9476a9a43a64fc103033ed265117e55c9d6b466776a",
+    "count": 1
+   },
+   "digest": "47cd20e144b25c2f590087a93930bd0d8e3bf079f70918c1ab219333934629d7",
+   "code": "47CD20E1",
+   "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+   "signature": "1YypDyof1ct1MKc4JaHa5JVespA+6hT+eVS+zK2yjaHIrnh1mONclDy/rD124qyraJ65QBqbAWMMG/SofjSJCA=="
+  }
+ }
+}
