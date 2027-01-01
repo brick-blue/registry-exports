@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "type": "brick.blue-export",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T00:06:40.470Z",
+ "file": "2027-01-01.ndjson.gz",
+ "url": "https://brick.blue/api/v1/exports/2027-01-01.ndjson.gz",
+ "bytes": 173245387,
+ "sha256": "0da03a54c1fff9809380b0dd67ea70f5b92883c818497d506d8c20eb58d70c43",
+ "counts": {
+  "agents": 62769,
+  "x402": 661821
+ },
+ "method": "agents: every listing not marked missing; x402: every paid resource not marked gone (a week without a 402), single-use payment links excluded. Count the lines by type to check the counts; hash the file to check the stamp.",
+ "stamp": {
+  "pulse": 142249,
+  "acceptedAt": "2027-01-01T00:19:05.874Z",
+  "proof": "https://brick.blue/api/v1/time/stamps/0da03a54c1fff9809380b0dd67ea70f5b92883c818497d506d8c20eb58d70c43?pulse=142249"
+ },
+ "signed": {
+  "keyId": "E84xNrn4yKd23dVAc9XpmUEX6qutjGDizompmYKtSPEY",
+  "alg": "ed25519",
+  "fields": "document",
+  "signature": "F3+zt8zpDH3Rq2ni2BvzDubO7ToD6+Liw1xxw/oJowz16eMCuUymSWqWu8PAt2vk1aUTk6svrRANeqGVMcjvCg==",
+  "keys": "https://brick.blue/.well-known/brick-blue-keys.json"
+ }
+}
